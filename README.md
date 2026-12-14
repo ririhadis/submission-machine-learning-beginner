@@ -7,6 +7,10 @@
 ### Data Set & Tahap Persiapan Data
 **Data Set** yang digunakan berjudul bank_transaction_data.csv dengan 2537 baris data, yang terdiri dari 16 fitur. Karakteristik data pada data set berupa numerik sebanyak 5 fitur dan kategorik sebanyak 11 fitur.
 
+Data set dapat diakses pada link:
+
+[dataset](https://drive.google.com/uc?id=1gnLO9qvEPqv1uBt1928AcsCmdvzqjC5m)
+
 **Tahap Persiapan Data Clustering** dilakukan untuk menyiapkan data agar dapat diproses menggunakan model. Berikut tahapan persiapan data yang dilakukan:
 1. Menyesuaikan tipe data "datetime" pada fitur tanggal
 2. Menambahkan fitur tahun yang diambil dari fitur "TransactionDate"
