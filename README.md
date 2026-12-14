@@ -17,21 +17,21 @@
 8. Menghapus duplikat
 9. Mengganti outlier dengan batas atas dan batas bawah
 10. Melakukan binning untuk melihat demografi kelompok usia
-** Tahap Persiapan Data Klasifikasi ** dilakukan untuk memilih fitur dan membagi data untuk di proses pada model. Berikut tahapan persiapan data yang dilakukan :
+**Tahap Persiapan Data Klasifikasi** dilakukan untuk memilih fitur dan membagi data untuk di proses pada model. Berikut tahapan persiapan data yang dilakukan :
 1. Memisahkan fitur (X) dan target (Y)
 2. Melakukan splitting dengan porsi data latih sebesar 80% dan data test sebesar 20%
 ---
 ### Pendekatan & Arsitektur Model
 Projek ini menggunkan arsitektur model:
-** Clustering ** : menggunakan model K-Means, dikarenakan setelah melakukan binning pada data terlihat pengelompokkan berdasarkan pada kemiripan transaksi
-** Klasifikasi ** : membandingkan tiga model klasifikasi yaitu DecisionTree, KNeighbors, dan Support Vector Machine (SVM). Berikut alasan penggunaan masing-masing model:
+**Clustering** : menggunakan model K-Means, dikarenakan setelah melakukan binning pada data terlihat pengelompokkan berdasarkan pada kemiripan transaksi
+**Klasifikasi** : membandingkan tiga model klasifikasi yaitu DecisionTree, KNeighbors, dan Support Vector Machine (SVM). Berikut alasan penggunaan masing-masing model:
 1. DecisionTree : digunakan untuk mengklasifikasi data agar model mengenal target klasifikasi dengan memetakan pengambilan keputusan dalam bentuk struktur pohon.
 2. KNeighbors : digunakan untuk mengklasifikasi data agar model mengklasifikasi target berdasarkakn kemiripan jarak dengan tetangga terdekatnya
 3. SVM : digunakan untuk mengklasifikasi data dengan memisahkan antar target dengan jarak selebar mungkin
 ---
 ### Hasil Evaluasi
-** Clustering **: dengan K-elbows 3 menghasilkan `silhouette_score 0.5312888598247376`, setelah dilakukan PCA dengan K-Elbows 3 menghasilkan `silhouette_score  1.1214946133455554e-17`
+**Clustering**: dengan K-elbows 3 menghasilkan `silhouette_score 0.5312888598247376`, setelah dilakukan PCA dengan K-Elbows 3 menghasilkan `silhouette_score  1.1214946133455554e-17`
 Dari hasil silhouette_score maka hasil evaluasi yang bisa digunakan adalah Clustering sebelum dilakukan PCA.
-** Klasifikasi **
+**Klasifikasi**
 Berikut hasil evaluasi dari tiga model pada klasifikasi:
 ![decisiontree](./decisiontree.png)
