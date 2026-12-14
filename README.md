@@ -53,8 +53,8 @@ Berikut hasil evaluasi dari tiga model pada klasifikasi:
 ![altSVM](./svm.png)
 ---
 ### Tuning
-Tuning dilakukan pada model klasifikasi K-Nearest Neighbours dengan tiga macam percobaan tuning.
+Tuning dilakukan pada model klasifikasi K-Nearest Neighbours dengan tiga macam percobaan tuning yaitu Grid Search, Randomized Search, dan Bayes Search.
 
-Berikut hasil dari tuning yang dilakukan:
+Dari ketiga tuning yang dilakukan menampilkan hasil yang sama seperti pada gambar di bawah ini
 
-1. Grid Search
+
