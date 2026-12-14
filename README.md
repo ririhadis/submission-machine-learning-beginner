@@ -72,7 +72,7 @@ All three tuning experiments produced the same result as shown in the image belo
 * Klasifikasi yang dilakukan untuk menguji data berdasarkan clustering yang sudah dilakukan sebelumnya
 ---
 ### Data Set & Tahap Persiapan Data
-**Data Set** yang digunakan berjudul bank_transaction_data.csv dengan 2537 baris data, yang terdiri dari 16 fitur. Karakteristik data pada data set berupa numerik sebanyak 5 fitur dan kategorik sebanyak 11 fitur.
+**Data Set** yang digunakan berjudul `bank_transaction_data.csv` dengan 2537 baris data, yang terdiri dari 16 fitur. Karakteristik data pada data set berupa numerik sebanyak 5 fitur dan kategorik sebanyak 11 fitur.
 
 Data set dapat diakses pada link:
 
