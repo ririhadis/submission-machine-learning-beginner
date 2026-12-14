@@ -38,7 +38,9 @@ Dari hasil silhouette_score maka hasil evaluasi yang bisa digunakan adalah Clust
 
 **Klasifikasi**
 Berikut hasil evaluasi dari tiga model pada klasifikasi:
+
 1. Decision Tree
 ![altdecisiontree](./decisiontree.png)
+
 2. K-Nearest Neighbors
 ![altKNN](./kneighbours.png)
