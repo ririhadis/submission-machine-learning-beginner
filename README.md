@@ -17,6 +17,7 @@
 8. Menghapus duplikat
 9. Mengganti outlier dengan batas atas dan batas bawah
 10. Melakukan binning untuk melihat demografi kelompok usia
+
 **Tahap Persiapan Data Klasifikasi** dilakukan untuk memilih fitur dan membagi data untuk di proses pada model. Berikut tahapan persiapan data yang dilakukan :
 1. Memisahkan fitur (X) dan target (Y)
 2. Melakukan splitting dengan porsi data latih sebesar 80% dan data test sebesar 20%
