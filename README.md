@@ -9,7 +9,7 @@
 
 Data set dapat diakses pada link:
 
-[dataset](https://drive.google.com/uc?id=1gnLO9qvEPqv1uBt1928AcsCmdvzqjC5m)
+[BankTransactionData](https://drive.google.com/uc?id=1gnLO9qvEPqv1uBt1928AcsCmdvzqjC5m)
 
 **Tahap Persiapan Data Clustering** dilakukan untuk menyiapkan data agar dapat diproses menggunakan model. Berikut tahapan persiapan data yang dilakukan:
 1. Menyesuaikan tipe data "datetime" pada fitur tanggal
