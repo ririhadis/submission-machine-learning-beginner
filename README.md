@@ -1,5 +1,5 @@
 # Clustering Bank Transaction Data
---
+---
 ### Projek ini terdiri dari dua tahapan, yaitu:
 * Clustering yang dilakukan untuk mengelompokkan nasabah berdasarkan besaran transaksi dan umur agar bisa ditentukan jenis pelayanan dan metode marketing yang akan diberikan kepada nasabah untuk dapat bertransaksi berkelanjutan
 * Klasifikasi yang dilakukan untuk menguji data berdasarkan clustering yang sudah dilakukan sebelumnya
