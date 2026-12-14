@@ -33,7 +33,8 @@ Projek ini menggunkan arsitektur model:
 3. SVM : digunakan untuk mengklasifikasi data dengan memisahkan antar target dengan jarak selebar mungkin
 ---
 ### Hasil Evaluasi
-**Clustering**: dengan K-elbows 3 menghasilkan `silhouette_score 0.5312888598247376`, setelah dilakukan PCA dengan K-Elbows 3 menghasilkan `silhouette_score  1.1214946133455554e-17`
+**Clustering**: dengan K-elbows 3 menghasilkan `silhouette_score 0.5312888598247376`, setelah dilakukan PCA dengan K-Elbows 3 menghasilkan `silhouette_score  1.1214946133455554e-17`.
+
 Dari hasil silhouette_score maka hasil evaluasi yang bisa digunakan adalah Clustering sebelum dilakukan PCA.
 
 **Klasifikasi**
