@@ -47,3 +47,14 @@ Berikut hasil evaluasi dari tiga model pada klasifikasi:
 2. K-Nearest Neighbors
 
 ![altKNN](./kneighbours.png)
+
+3. Support Vector Machine
+
+![altSVM](./svm.png)
+---
+### Tuning
+Tuning dilakukan pada model klasifikasi K-Nearest Neighbours dengan tiga macam percobaan tuning.
+
+Berikut hasil dari tuning yang dilakukan:
+
+1. Grid Search
