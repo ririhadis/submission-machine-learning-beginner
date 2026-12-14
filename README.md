@@ -6,7 +6,8 @@
 ---
 ### Data Set & Tahap Persiapan Data
 **Data Set** yang digunakan berjudul bank_transaction_data.csv dengan 2537 baris data, yang terdiri dari 16 fitur. Karakteristik data pada data set berupa numerik sebanyak 5 fitur dan kategorik sebanyak 11 fitur.
-** Tahap Persiapan Data Clustering ** dilakukan untuk menyiapkan data agar dapat diproses menggunakan model. Berikut tahapan persiapan data yang dilakukan:
+
+**Tahap Persiapan Data Clustering** dilakukan untuk menyiapkan data agar dapat diproses menggunakan model. Berikut tahapan persiapan data yang dilakukan:
 1. Menyesuaikan tipe data "datetime" pada fitur tanggal
 2. Menambahkan fitur tahun yang diambil dari fitur "TransactionDate"
 3. Melakukan feature scaling
@@ -57,4 +58,5 @@ Tuning dilakukan pada model klasifikasi K-Nearest Neighbours dengan tiga macam p
 
 Dari ketiga tuning yang dilakukan menampilkan hasil yang sama seperti pada gambar di bawah ini
 
+![altgrid](./grid.png)
 
