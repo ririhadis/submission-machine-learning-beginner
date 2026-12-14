@@ -1,7 +1,6 @@
 # Machine Learning Bank Transaction Data
 ---
 #### English Version
-# Machine Learning Bank Transaction Data
 ---
 ### This project consists of two stages:
 - Clustering, carried out to group customers based on transaction amount and age so that the appropriate type of service and marketing methods can be determined to encourage sustainable transactions
