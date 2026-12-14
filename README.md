@@ -24,7 +24,9 @@
 ---
 ### Pendekatan & Arsitektur Model
 Projek ini menggunkan arsitektur model:
+
 **Clustering** : menggunakan model K-Means, dikarenakan setelah melakukan binning pada data terlihat pengelompokkan berdasarkan pada kemiripan transaksi
+
 **Klasifikasi** : membandingkan tiga model klasifikasi yaitu DecisionTree, KNeighbors, dan Support Vector Machine (SVM). Berikut alasan penggunaan masing-masing model:
 1. DecisionTree : digunakan untuk mengklasifikasi data agar model mengenal target klasifikasi dengan memetakan pengambilan keputusan dalam bentuk struktur pohon.
 2. KNeighbors : digunakan untuk mengklasifikasi data agar model mengklasifikasi target berdasarkakn kemiripan jarak dengan tetangga terdekatnya
@@ -33,6 +35,7 @@ Projek ini menggunkan arsitektur model:
 ### Hasil Evaluasi
 **Clustering**: dengan K-elbows 3 menghasilkan `silhouette_score 0.5312888598247376`, setelah dilakukan PCA dengan K-Elbows 3 menghasilkan `silhouette_score  1.1214946133455554e-17`
 Dari hasil silhouette_score maka hasil evaluasi yang bisa digunakan adalah Clustering sebelum dilakukan PCA.
+
 **Klasifikasi**
 Berikut hasil evaluasi dari tiga model pada klasifikasi:
 ![decisiontree](./decisiontree.png)
